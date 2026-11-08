@@ -10,6 +10,8 @@
 <img width="1920" height="1280" alt="Image" src="https://github.com/user-attachments/assets/5bffb77c-c752-4777-8512-31cba9fdbf24" />
 <img width="2048" height="1152" alt="Image" src="https://github.com/user-attachments/assets/6cd01927-c22b-446e-9611-115632a279be" />
 
+Disclaimer: All financial figures provided herein are purely hypothetical, estimated for illustrative purposes only, and do not constitute a binding rule or official guarantee.
+
 
 ## Executive Summary
 
