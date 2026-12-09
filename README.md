@@ -44,6 +44,12 @@ This **Software-in-the-Loop (SIL)** certificate establishes the static complianc
 
 
 
+**Raw Symbol Table Verification (`nm -u`):**  
+The unedited linker symbol dump confirms that the compiled object (`baseline_obj.o`) references exclusively four standard math intrinsics (`cos`, `exp`, `pow`, `sin`) alongside the compiler stack-guard (`__stack_chk_fail`), providing forensic proof of zero dynamic memory allocation (`malloc`/`free`/`new`) and zero external library dependencies.
+
+
+
+<img width="696" height="422" alt="Screenshot_٢٠٢٦١٢١٠-٠١٥٠٤٧_Gallery" src="https://github.com/user-attachments/assets/c24e6575-464e-4e5d-88c1-a0a627e08435" />
 
 
 
