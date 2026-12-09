@@ -19,6 +19,25 @@ The GEONMI-MEMS Zero-Heap VLEO Flight Engine is an advanced, commercial-grade C+
 
 Engineered under strict ECSS and MISRA-C++ space standards, the framework operates with Zero Dynamic Memory Allocation (Zero Heap) and absolute determinism, guaranteeing zero memory fragmentation and predictable real-time performance on embedded flight hardware.
 
+
+### Official Audit Certificate Captures
+
+#### 1. Phase I: Deep Runtime & 1-Ton (1000.0 kg) Agnostic Stress Audit (`#3879-2304`)
+This certificate documents the comprehensive runtime and static audit of the closed-source master core (`main_audit.cpp`, SHA-256: `387996f8...`) within an isolated compilation environment (`-O3 -Wall -Wextra -Werror -fno-exceptions -fno-rtti`). The strict five-point verification proves that the isolated object (`user_code.o`) contains zero dynamic memory symbols (`nm -u`), allocates strictly `0 Bytes` on the heap during live ABI-trapped execution, and compiles down to an ultra-compact `9,092 Bytes` of active machine instructions (`.text`). When subjected to external payload stress injection equivalent to a `1000.0 kg (1 Ton)` satellite class, the scale-invariant core executed cleanly with absolute numerical stability (`Exit Code: 0`) in `0.0062 seconds`.
+
+
+<img width="607" height="540" alt="IMG-20261209-WA0002" src="https://github.com/user-attachments/assets/1d2c4d73-f943-42e7-a4d3-ebe774c18286" />
+
+#### 2. Phase II: Baseline Static Compliance & Symbol Verification (`c3fe5d6c...`)
+This certificate establishes the initial static and symbolic compliance baseline for the master core (`main_audit.cpp`, SHA-256: `c3fe5d6c...`) prior to live payload stress testing. The audit confirms strict adherence to `ISO C++17` flight-software standards (`0 warnings and 0 errors detected`), complete absence of external dynamic memory allocation symbols (`0 dynamic heap allocation symbols detected`), and deterministic execution (`Exit Code: 0`) tailored for embedded VLEO architectures.
+
+
+
+<img width="1354" height="561" alt="IMG-20261208-WA0014(1)" src="https://github.com/user-attachments/assets/284d3d7d-cb8b-4368-ae9a-9a156a3e6d38" />
+
+
+
+
 ## Intellectual Property & Official Legal Warning
 
 PROPERTY & ARCHITECT: Mohammed Talal Kadri
