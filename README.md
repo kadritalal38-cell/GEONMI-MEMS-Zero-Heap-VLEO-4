@@ -7,14 +7,8 @@
 ![RealTime](https://img.shields.io/badge/Execution-100%20Hz%20Deterministic%20Loop-orange.svg)
 ![Application](https://img.shields.io/badge/Domain-100%25%20Civilian%20%26%20Commercial-brightgreen.svg)
 ![Repository]
-
-
-
 (https://img.shields.io/badge/Access-Private%20%2F%20Under%20NDA-darkred.svg)
 <img width="1920" height="1280" alt="Image" src="https://github.com/user-attachments/assets/5bffb77c-c752-4777-8512-31cba9fdbf24" />
-
-
-
 <img width="2048" height="1152" alt="Image" src="https://github.com/user-attachments/assets/6cd01927-c22b-446e-9611-115632a279be" />
 
 
@@ -29,6 +23,9 @@ Engineered under strict ECSS and MISRA-C++ space standards, the framework operat
 
 
 ### Official Audit Certificate Captures
+> **Verification Scope & Chronology:** The audit captures below are presented in the chronological order in which they were executed. They represent **Software-in-the-Loop (SIL)** verification milestones proving deterministic execution, numerical stability, and strict Zero-Heap compliance prior to target flight-hardware integration (HIL).
+
+
 
 #### 1. Phase I: Deep Runtime & 1-Ton (1000.0 kg) Agnostic Stress Audit (`#3879-2304`)
 This certificate documents the comprehensive runtime and static audit of the closed-source master core (`main_audit.cpp`, SHA-256: `387996f8...`) within an isolated compilation environment (`-O3 -Wall -Wextra -Werror -fno-exceptions -fno-rtti`). The strict five-point verification proves that the isolated object (`user_code.o`) contains zero dynamic memory symbols (`nm -u`), allocates strictly `0 Bytes` on the heap during live ABI-trapped execution, and compiles down to an ultra-compact `9,092 Bytes` of active machine instructions (`.text`). When subjected to external payload stress injection equivalent to a `1000.0 kg (1 Ton)` satellite class, the scale-invariant core executed cleanly with absolute numerical stability (`Exit Code: 0`) in `0.0062 seconds`.
