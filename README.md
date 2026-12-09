@@ -38,6 +38,10 @@ This certificate establishes the initial static and symbolic compliance baseline
 
 
 
+
+<img width="674" height="722" alt="Screenshot_٢٠٢٦١٢٠٩-١١٢٧٣٦_Chrome" src="https://github.com/user-attachments/assets/d547c4ff-0188-4bdb-b97c-0d29c74b80bb" />
+
+
 ## Intellectual Property & Official Legal Warning
 
 PROPERTY & ARCHITECT: Mohammed Talal Kadri
