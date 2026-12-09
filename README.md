@@ -34,14 +34,12 @@ Engineered under strict ECSS and MISRA-C++ space standards, the framework operat
 > **Verification Scope & Chronology:** The audit captures below are presented in the chronological order in which they were executed. They represent **Software-in-the-Loop (SIL)** verification milestones proving deterministic execution, numerical stability, and strict Zero-Heap compliance prior to target flight-hardware integration (HIL).
 > 
 
-#### 1. Phase I: Baseline Static Compliance & Symbol Verification (`c3fe5d6c...`)
-This certificate establishes the initial static and symbolic compliance baseline for the master core (`main_audit.cpp`, SHA-256: `c3fe5d6c...`) prior to live payload stress testing. The audit confirms strict adherence to `ISO C++17` flight-software standards (`0 warnings and 0 errors detected`), complete absence of external dynamic memory allocation symbols (`0 dynamic heap allocation symbols detected`), and deterministic execution (`Exit Code: 0`) tailored for embedded VLEO architectures.
+#### 1. Phase I: Baseline Static Compliance, Zero-Heap & Zero-Dependency Verification (`#3879-0101`)
+
+This **Software-in-the-Loop (SIL)** certificate establishes the static compliance, symbolic purity, and standalone integrity baseline for the master core (`main_audit.cpp`, SHA-256: `387996f8...`) prior to live payload stress testing. Compiled under strict ISO C++17 flight-software flags (`-O3 -Wall -Wextra -Werror -pedantic -fno-exceptions -fno-rtti`), the audit confirms **0 compiler warnings or errors**, **0 dynamic heap allocation symbols** (`nm -u`), and **0 external third-party library dependencies** (`Ext Deps: 0`), proving that the flight core is 100% self-contained. The verified binary compiles down to an ultra-compact **9,092 Bytes** of deterministic machine code (`.text`) and terminates cleanly (`Clean Exit: 0`) for embedded VLEO flight architectures.
 
 
 
-
-
-<img width="1354" height="561" alt="IMG-20261208-WA0014(1)" src="https://github.com/user-attachments/assets/284d3d7d-cb8b-4368-ae9a-9a156a3e6d38" />
 
 
 
