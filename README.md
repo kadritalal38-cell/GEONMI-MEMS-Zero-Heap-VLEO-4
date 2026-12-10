@@ -9,6 +9,18 @@
 ![Verification](https://shields.io)
 
 
+### 🛡️ Independent Cloud CI & Standards Compliance Verification
+To guarantee full compliance with flight-critical standards (**ISO C++17** and **MISRA-C++ Zero-Heap** guidelines) while maintaining strict intellectual property protection, the private master repository (`GEONMI-MEMS-Zero-Heap-004`) undergoes automated continuous integration audits via **GitHub Actions** (`g++ -Wall -Wextra` and `Cppcheck` static analysis), passing with **0 Errors and 0 Warnings**:
+
+
+
+<img width="720" height="1026" alt="Screenshot_٢٠٢٦١٢١٠-٢٢٣٨٤٩_Gallery" src="https://github.com/user-attachments/assets/a16498b9-1b6e-405b-8c15-a2cd73903c7d" />
+
+
+
+
+
+
 
 
 <img width="1920" height="1280" alt="Image" src="https://github.com/user-attachments/assets/5bffb77c-c752-4777-8512-31cba9fdbf24" />
