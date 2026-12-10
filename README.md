@@ -15,7 +15,7 @@
 To guarantee full compliance with flight-critical standards (**ISO C++17** and **MISRA-C++ Zero-Heap** guidelines) while maintaining strict intellectual property protection, the private master repository (`GEONMI-MEMS-Zero-Heap-004`) undergoes automated continuous integration audits via **GitHub Actions** (`g++ -Wall -Wextra` and `Cppcheck` static analysis), passing with **0 Errors and 0 Warnings**:
 
 
-
+---
 
 
 
@@ -24,7 +24,7 @@ To guarantee full compliance with flight-critical standards (**ISO C++17** and *
 
 
 
-
+---
 
 
 
