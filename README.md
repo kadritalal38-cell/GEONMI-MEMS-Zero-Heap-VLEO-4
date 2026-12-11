@@ -20,7 +20,7 @@ To guarantee full compliance with flight-critical standards (**ISO C++17** and *
 ---
 
 
-<img width="720" height="1026" alt="Screenshot_٢٠٢٦١٢١٠-٢٢٣٨٤٩_Gallery" src="https://github.com/user-attachments/assets/a16498b9-1b6e-405b-8c15-a2cd73903c7d" />
+<img width="720" height="1187" alt="Screenshot_٢٠٢٦١٢١١-٠٥٥١٢٥_Gallery" src="https://github.com/user-attachments/assets/f70a9a02-7f5b-4d11-b1c2-37cab80d5fb5" />
 
 
 
